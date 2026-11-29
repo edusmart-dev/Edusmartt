@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Class 11 | EduSmart</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f4f7fc;
+ color:#17243b;
+}
+header{
+ background:#071a3b;
+ color:white;
+ padding:25px 18px;
+}
+header h1{margin:0;font-size:28px}
+header p{color:#cbd5e1}
+.hero{
+ background:linear-gradient(135deg,#102e63,#2867d8);
+ color:white;
+ padding:40px 22px;
+}
+.hero h2{font-size:30px}
+.hero p{line-height:1.7}
+.container{padding:25px 18px}
+.subjects{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:15px;
+}
+.card{
+ background:white;
+ padding:20px 14px;
+ border-radius:16px;
+ box-shadow:0 4px 15px #00000010;
+}
+.card h3{font-size:19px}
+.card p{color:#64748b;line-height:1.5}
+button{
+ background:#2867e8;
+ color:white;
+ border:0;
+ padding:12px;
+ border-radius:9px;
+ font-size:15px;
+ width:100%;
+}
+.resources{
+ background:white;
+ padding:20px;
+ margin-top:25px;
+ border-radius:16px;
+ line-height:2;
+}
+footer{
+ background:#071a3b;
+ color:white;
+ text-align:center;
+ padding:25px;
+ margin-top:35px;
+}
+a{color:#2867e8;text-decoration:none}
+@media(max-width:380px){
+ .subjects{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>EduSmart 🎓</h1>
+<p>Class 11 | CBSE Learning Portal</p>
+</header>
+
+<section class="hero">
+<h2>Welcome to Class 11!</h2>
+<p>
+Learn smarter with chapter-wise notes,
+NCERT solutions and practice questions.
+Your learning journey starts here.
+</p>
+</section>
+
+<div class="container">
+
+<h2>Explore Your Subjects</h2>
+
+<div class="subjects">
+
+<div class="card">
+<h3>📘 Physics</h3>
+<p>Concepts, formulas and numerical practice.</p>
+<button onclick="show('Physics')">Explore Physics</button>
+</div>
+
+<div class="card">
+<h3>🧪 Chemistry</h3>
+<p>Understand chemistry with easy explanations.</p>
+<button onclick="show('Chemistry')">Explore Chemistry</button>
+</div>
+
+<div class="card">
+<h3>📐 Mathematics</h3>
+<p>Chapter-wise learning and problem solving.</p>
+<button onclick="show('Mathematics')">Explore Maths</button>
+</div>
+
+<div class="card">
+<h3>🧬 Biology</h3>
+<p>Learn biological concepts and diagrams.</p>
+<button onclick="show('Biology')">Explore Biology</button>
+</div>
+
+</div>
+
+<div class="resources">
+<h2>📚 Study Resources</h2>
+<p>📝 Chapter-wise Notes</p>
+<p>📖 NCERT Solutions</p>
+<p>🎯 Important Questions</p>
+<p>✅ MCQ Practice Tests</p>
+<p id="message">Select a subject to get started.</p>
+</div>
+
+</div>
+
+<footer>
+<h3>EduSmart</h3>
+<p>Founder & CEO: Dev Mishra</p>
+<p>Learn • Practice • Excel</p>
+</footer>
+
+<script>
+function show(subject){
+document.getElementById("message").innerText=
+subject+" resources will be added soon.";
+}
+</script>
+
+</body>
+</html>
